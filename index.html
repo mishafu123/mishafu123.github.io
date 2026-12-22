@@ -14,9 +14,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <style>
-      h2 { font-weight: 700; font-size: 26px; }
+      /* text: solid black, normal weight on Mac screens */
+      body { font-size: 14px; color: #000; -webkit-font-smoothing: auto; -moz-osx-font-smoothing: auto; }
+      .bio-links, .paper-links { color: #000; }
+
+      /* headings */
+      h2 { font-weight: 700; font-size: 24px; }
       .name { font-weight: 700; }
-      .section-header { padding-top: 28px; }
+
+      /* same compact spacing for every section */
+      .section-header { padding: 20px 16px 0; }
+      .bio + .section-header { padding-top: 4px; }
+      .section-header h2 { margin-bottom: 6px; }
+      .section-header p { margin: 0; }
+      .section-header ul { margin: 0; padding-left: 20px; }
+      .section-header li { margin-bottom: 4px; }
+      .papers { margin-top: 6px; gap: 0; }
+      .paper-media { padding: 8px 16px; }
+      .site-footer { margin-top: 24px; padding: 0 16px; }
     </style>
   </head>
 
@@ -112,20 +127,20 @@
       <!-- ============ HONORS ============ -->
       <section class="section-header">
         <h2>Selected Honors</h2>
-        <p>
-          Computing Research Association (CRA) Outstanding Undergraduate Researcher Award Finalist, 2026-27<br>
-          USC Trustee Scholar (full-tuition merit scholarship), 2023 to 2027<br>
-          USC Viterbi CURVE Research Fellow, 2025 and 2026
-        </p>
+        <ul>
+          <li>Computing Research Association (CRA) Outstanding Undergraduate Researcher Award Finalist, 2026-27</li>
+          <li>USC Trustee Scholar (full-tuition merit scholarship), 2023 to 2027</li>
+          <li>USC Viterbi CURVE Research Fellow, 2025 and 2026</li>
+        </ul>
       </section>
 
       <!-- ============ SERVICE ============ -->
       <section class="section-header">
         <h2>Service</h2>
-        <p>
-          Organizer, Workshop on Human User Simulation in HRI, HRI 2027<br>
-          Reviewer, Robotics: Science and Systems (RSS), 2027
-        </p>
+        <ul>
+          <li>Organizer, Workshop on Human User Simulation in HRI, HRI 2027</li>
+          <li>Reviewer, Robotics: Science and Systems (RSS), 2027</li>
+        </ul>
       </section>
 
       <!-- ============ BOTTOM OF PAGE ============ -->
